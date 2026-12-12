@@ -136,6 +136,7 @@ section + section { border-top: 1px solid var(--border); }
 .app-row p { margin: 2px 0 0; }
 .app-row .chev { margin-left: auto; color: var(--text-tertiary); font-size: 22px; }
 .app-row { position: relative; }
+.app-row + .app-row { margin-top: 16px; }
 .app-link { color: inherit; text-decoration: none; }
 .app-link::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
 .stores { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; position: relative; z-index: 1; }
