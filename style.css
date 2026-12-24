@@ -143,6 +143,11 @@ section + section { border-top: 1px solid var(--border); }
 .stores + .chev { margin-left: 0; }
 .store { display: inline-flex; align-items: center; gap: 7px; height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-raised); color: var(--text); text-decoration: none; font-size: 13px; font-weight: 600; white-space: nowrap; }
 .store:hover { background: var(--border); }
+.store.soon { color: var(--text-secondary); background: transparent; border-style: dashed; cursor: default; }
+.store small { margin-left: 4px; font-size: 12px; font-weight: 500; color: var(--text-tertiary); }
+.actions .stores { margin-left: 0; }
+.prose.help { padding: 0 20px; }
+.prose.help h2 { font-size: clamp(26px, 3.6vw, 36px); margin: 0 0 12px; }
 .store svg { width: 16px; height: 16px; fill: currentColor; flex: 0 0 auto; }
 
 /* Prose pages */
